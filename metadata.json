@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Master",
+  "description": "A highly polished, responsive, and professional SaaS Admin Dashboard with dark/light modes, interactive Recharts, and customizable profiles and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
